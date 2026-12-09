@@ -32,7 +32,7 @@ _To be added once the first model is evaluated on the held-out time period._
 Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/Binary-Man/no-show-engine.git
+git clone https://github.com/Victor-Koko/no-show-engine.git
 cd no-show-engine
 uv sync
 ```

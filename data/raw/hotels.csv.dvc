@@ -1,0 +1,13 @@
+md5: ee9176aa9052f5ea2e8ba2655d9b3878
+frozen: true
+deps:
+- checksum: '"f80210f700f52b445f03a74d47254ccff92b49d9f79d04974fd78036375c1e6f"'
+  size: 16855599
+  hash: md5
+  path: 
+    https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2020/2020-02-11/hotels.csv
+outs:
+- md5: 5bf588c5a949443e021fb7c847d31b27
+  size: 16855599
+  hash: md5
+  path: hotels.csv
